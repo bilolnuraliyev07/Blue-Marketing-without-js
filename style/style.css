@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+body {
+    background: #E5E5E5;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+
+    margin-top: 50px;
+}
+
+.header-work {
+    background: url(../images/Фон.png) no-repeat center / cover;
+    height: 500px;
+    border-radius: 15px;
+
+}
+
+.header-work__info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    margin-left: 50px;
+}
+
+
+.header-work__title {
+    font-family: "RB";
+    font-weight: 700;
+    font-size: 50px;
+    color: #464748;
+    max-width: 332px;
+    width: 100%;
+
+}
+
+.header-work__text {
+    font-family: "RR";
+    font-weight: 400;
+    font-size: 16px;
+    text-align: justify;
+    color: #696868;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    max-width: 314px;
+    width: 100%;
+}
+
+.header-work__link {
+    font-family: "RR";
+    font-weight: 400;
+    font-size: 16px;
+    text-align: justify;
+    color: #fff;
+    border-radius: 30px;
+    max-width: 200px;
+    width: 100%;
+    height: 33px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 3px 10px 0 rgba(0, 0, 0, 0.3);
+    background: #3fa5d5;
+    transition: all 500ms;
+}
+
+.header-work__link:hover{
+     background: #2a86b1;
+} 
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 25px;
+    width: 100px;
+    transition: all 500ms;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+    background: #fff;
+    overflow: hidden;
+}
+
+.nav:hover {
+    width: 234px;
+}
+
+.nav-logo {
+    width: 50px;
+    height: 50px;
+}
+
+.nav-list{
+    
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+
+.nav-list__link {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-link__icon {
+    color: #939393;
+    width: 45px;
+    height: 36px;
+    transition: all 500ms;
+    margin: 10px;
+}
+
+.nav-link__icon:hover {
+    color: #2a86b1;
+}
+
+.nav-link__span {
+    color: #939393;
+    font-family: "RR";
+    font-weight: 400;
+    font-size: 18px;
+    text-align: center;
+    color: #939393;
+    transition: all 500ms;
+    width: 100px;
+    text-align: left;
+}
+
+.nav-link__span:hover {
+    color: #2a86b1;
+}
+
+.nav-ava {
+    width: 50px;
+    height: 50px;
+}

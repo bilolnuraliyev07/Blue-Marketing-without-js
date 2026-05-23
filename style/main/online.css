@@ -1,0 +1,88 @@
+.online{
+    margin-top: 50px;
+}
+
+
+
+.online-wrapper {
+    display: flex;
+    justify-content: space-between;
+}
+
+.online-wrapper__left {
+    width: 67%;
+
+}
+
+.online-left__title {
+    font-family: "RB";
+    font-weight: 700;
+    font-size: 20px;
+    text-align: justify;
+    color: #686868;
+    margin-bottom: 30px;
+}
+
+.online-left__info {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.online-left__text {
+    font-family: "RR";
+    font-weight: 400;
+    font-size: 16px;
+    text-align: justify;
+    color: #545454;
+    background: white;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.online-wrapper__right {
+    width: 25%;
+}
+
+.online-right__title {
+    font-family: "RB";
+    font-weight: 700;
+    font-size: 20px;
+    color: #686868;
+    margin-bottom: 30px;
+}
+
+.online-right__catalog {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.online-right__boxes {
+    border-radius: 8px;
+    background: #fff;
+    display: flex;
+    padding: 15px;
+    gap: 20px;
+}
+
+.online-boxes__photo {}
+
+.online-boxes__access {}
+
+.online-access__title {
+    font-family: "RR";
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 94%;
+    text-align: justify;
+    color: #323232;
+}
+
+.online-access__text {
+    font-family: "RL";
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 94%;
+    color: #000;
+}

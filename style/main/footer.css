@@ -1,0 +1,39 @@
+.footer {
+    background: #3FA5D5;
+    height: 140px;
+    display: flex;
+    align-items: center;
+}
+
+.footer-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-left__title {
+    font-family: "RB";
+    font-weight: 700;
+    font-size: 50px;
+    color: #fff;
+}
+
+.footer-box__right {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-right__tel {
+    font-family: "RB";
+    font-weight: 700;
+    font-size: 18px;
+    color: #fff;
+}
+
+.footer-right__email {
+    font-family: "RR";
+    font-weight: 400;
+    font-size: 16px;
+    color: #fff;
+}
